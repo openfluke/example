@@ -5,6 +5,7 @@ Runnable Welvet examples — **every feature** from the
 
 | Folder | What |
 |--------|------|
+| [`install/`](install/) | **Per-OS × per-vendor-backend** env scripts + [`probe/`](install/probe/) (`accel.Probe`) — complements [Welvet installation.md](../welvet/installation.md) |
 | [`welvet/`](welvet/) | Book chapters 01–95 (NativeCPU **76–78**, QNN **79–81**, Metal **82–88**, **CUDA 89–95**): core → layers → runtime → systems → model → stubs — each with **When / Where / Why** + sample output |
 | [`cam/`](cam/) | Parallel cameral deep-dive: Freeze, Shadow, CamSync, DNAReg, Rotate, Combine, every layer-as-cam — **asserted PASS/FAIL proofs** |
 

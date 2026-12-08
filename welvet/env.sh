@@ -6,6 +6,8 @@ export GOTMPDIR="${GOTMPDIR:-$_root/.cache/gotmp}"
 export TMPDIR="${TMPDIR:-$_root/.cache/tmp}"
 mkdir -p "$GOCACHE" "$GOTMPDIR" "$TMPDIR"
 
+# Optional: per-backend install envs live in ../install/scripts (see ../install/README.md).
+
 # Hexagon HTP runtime DLL (welvet.qnn) — needed for §79–80 on windows/arm64.
 _qnn_dll="$_root/../../welvet/native/qnn/windows_arm64"
 if [[ -d "$_qnn_dll" ]]; then
