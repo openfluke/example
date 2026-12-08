@@ -7,7 +7,7 @@ function Get-WelvetGoRoot {
     if ($env:WELVET_GO_ROOT) { return $env:WELVET_GO_ROOT }
     $candidate = (Join-Path $script:WelvetExampleRoot '..\welvet' | Resolve-Path -ErrorAction SilentlyContinue)
     if ($candidate -and (Test-Path (Join-Path $candidate 'go.mod'))) { return $candidate.Path }
-    throw "Welvet Go checkout not found — set WELVET_GO_ROOT"
+    throw "Welvet Go checkout not found - set WELVET_GO_ROOT"
 }
 
 function Set-WelvetGoCache {
@@ -44,7 +44,10 @@ function Get-WelvetNativeBackendDir {
             if ("$goos/$goarch" -eq 'windows/amd64') { return Join-Path $Root 'native\cuda\windows_amd64' }
         }
         'opencl' {
-            if ("$goos/$goarch" -eq 'windows/arm64') { return Join-Path $Root 'native\opencl\windows_arm64' }
+            switch ("$goos/$goarch") {
+                'windows/amd64' { return Join-Path $Root 'native\opencl\windows_amd64' }
+                'windows/arm64' { return Join-Path $Root 'native\opencl\windows_arm64' }
+            }
         }
         'qnn' {
             if ("$goos/$goarch" -eq 'windows/arm64') { return Join-Path $Root 'native\qnn\windows_arm64' }

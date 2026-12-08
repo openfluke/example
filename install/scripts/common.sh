@@ -65,6 +65,7 @@ welvet_native_dir() {
     opencl)
       case "${goos}/${goarch}" in
         linux/amd64) echo "$root/native/opencl/linux_x86_64" ;;
+        windows/amd64) echo "$root/native/opencl/windows_amd64" ;;
         windows/arm64) echo "$root/native/opencl/windows_arm64" ;;
       esac ;;
     metal|mlx)

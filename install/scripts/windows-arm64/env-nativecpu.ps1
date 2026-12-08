@@ -5,7 +5,7 @@ Set-WelvetGoCache
 $mingw = if ($env:LLVM_MINGW_BIN) { $env:LLVM_MINGW_BIN } else { 'C:\llvm-mingw\bin' }
 $cc = Join-Path $mingw 'aarch64-w64-mingw32-clang.exe'
 $cxx = Join-Path $mingw 'aarch64-w64-mingw32-clang++.exe'
-if (-not (Test-Path $cc)) { Write-Warning "llvm-mingw not found at $mingw — set LLVM_MINGW_BIN" }
+if (-not (Test-Path $cc)) { Write-Warning "llvm-mingw not found at $mingw - set LLVM_MINGW_BIN" }
 $env:CGO_ENABLED = '1'
 $env:CC = $cc
 $env:CXX = $cxx

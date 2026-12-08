@@ -1,7 +1,7 @@
 # windows / arm64 (Snapdragon / WoA) — installation env scripts
 
 **Who:** Windows on ARM64 laptops (e.g. Snapdragon X).  
-**Why this folder:** This is the only Windows triplet with **OpenCL** and **QNN (Hexagon)** Go bindings plus `nativecpp`. Same llvm-mingw + PATH rules as amd64, but **aarch64** compilers and different DLL names (`libwelvet_opencl.dll`, `libwelvet_qnn.dll`).
+**Why this folder:** Windows ARM64 has **OpenCL** and **QNN (Hexagon)** Go bindings plus `nativecpp`. Desktop OpenCL also ships under [`windows-amd64`](../windows-amd64/README.md). Same llvm-mingw + PATH rules as amd64, but **aarch64** compilers and different artifact dirs (`windows_arm64`).
 
 ## Estimated setup time
 

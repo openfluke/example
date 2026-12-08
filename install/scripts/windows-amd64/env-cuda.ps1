@@ -5,5 +5,5 @@ $dir = Get-WelvetNativeBackendDir 'cuda' $env:WELVET_GO_ROOT
 $lib = Join-Path $dir 'libwelvet_cuda.dll'
 $env:WELVET_CUDA_LIBRARY = $lib
 Add-WelvetPath $dir
-if (-not (Test-Path $lib)) { Write-Warning "missing $lib — install NVIDIA CUDA (vendor)" }
+if (-not (Test-Path $lib)) { Write-Warning "missing $lib - install NVIDIA CUDA (vendor)" }
 Show-WelvetInstallEnv

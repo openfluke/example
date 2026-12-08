@@ -26,7 +26,7 @@ Per-OS and per-backend breakdowns: **read the README in your platform folder** (
 | [linux-arm64](scripts/linux-arm64/README.md) | Linux aarch64 — CPU + WebGPU |
 | [darwin-arm64](scripts/darwin-arm64/README.md) | Apple Silicon — CPU, Metal, MLX |
 | [darwin-amd64](scripts/darwin-amd64/README.md) | Intel Mac — pure Go / WebGPU only |
-| [windows-amd64](scripts/windows-amd64/README.md) | Windows x64 — CPU, CUDA |
+| [windows-amd64](scripts/windows-amd64/README.md) | Windows x64 — CPU, CUDA, OpenCL |
 | [windows-arm64](scripts/windows-arm64/README.md) | Snapdragon / WoA — CPU, OpenCL, QNN |
 | [Android](platforms/android.md) | jniLibs packaging |
 | [iOS](platforms/ios.md) | Xcode static libs |
@@ -70,7 +70,7 @@ Set **`WELVET_GO_ROOT`** if the engine checkout is not `../../welvet` (sibling o
 | **linux/arm64** | sh | sh | — | — | — | — | — | — | — | sh |
 | **darwin/arm64** | sh | sh | — | — | — | — | sh | sh | — | sh |
 | **darwin/amd64** | sh | — | — | — | — | — | — | — | — | sh |
-| **windows/amd64** | ps1 | ps1 | ps1 | — | — | — | — | — | — | ps1 |
+| **windows/amd64** | ps1 | ps1 | ps1 | — | — | ps1 | — | — | — | ps1 |
 | **windows/arm64** | ps1 | ps1 | — | — | — | ps1 | — | — | ps1 | ps1 |
 | **android** | doc | doc | doc | doc | doc | doc | — | — | doc | doc |
 | **ios** | doc | doc | — | — | — | — | doc | doc | — | — |
